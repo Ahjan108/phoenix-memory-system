@@ -1,0 +1,9 @@
+pathlib
+hashlib
+zipfile
+sqlite3
+shutil
+subprocess
+threading
+pytest>=7.0.0
+pytest-cov>=4.0.0

@@ -1,0 +1,16 @@
+# DF-02 Text Chat Importer Dependencies
+# Core dependencies for text parsing and JSON handling
+
+# Standard library modules (no external dependencies required)
+# All required modules are part of Python standard library:
+# - json: JSON serialization/deserialization
+# - logging: Logging functionality
+# - re: Regular expressions for pattern matching
+# - os: Operating system interface
+# - datetime: Date and time handling
+# - typing: Type hints
+# - pathlib: Path manipulation
+# - tempfile: Temporary file creation
+# - unittest: Testing framework
+
+# No external packages required - all functionality uses standard library 

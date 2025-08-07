@@ -1,0 +1,12 @@
+# DF-03: JSON Chat Importer Dependencies
+# Phoenix Memory System - Data Foundation Layer
+
+# No external dependencies required
+# This module uses only Python standard library:
+# - json (built-in)
+# - sqlite3 (built-in) 
+# - logging (built-in)
+# - datetime (built-in)
+# - pathlib (built-in)
+# - uuid (built-in)
+# - typing (built-in)

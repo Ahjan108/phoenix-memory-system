@@ -1,0 +1,2 @@
+# IT-02 Test Generator Dependencies
+# No external dependencies required - uses only Python standard library

@@ -1,0 +1,21 @@
+# DF-04: Markdown Chat Importer Dependencies
+# Phoenix Memory System - Data Foundation Layer
+
+# Core dependencies
+# Built-in Python modules only - no external dependencies required
+
+# Standard library modules used:
+# re         - Regular expression operations
+# logging    - Logging functionality  
+# tempfile   - Temporary file operations
+# os         - Operating system interface
+# datetime   - Date and time handling
+# pathlib    - Object-oriented filesystem paths
+# dataclasses - Data class creation
+# typing     - Type hints
+# json       - JSON encoder and decoder
+# unittest   - Unit testing framework
+
+# Development and testing
+# pytest>=7.0.0      # For enhanced testing (optional)
+# pytest-cov>=4.0.0  # For coverage reporting (optional)

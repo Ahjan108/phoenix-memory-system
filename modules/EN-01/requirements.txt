@@ -1,0 +1,16 @@
+# EN-01 Prompt Tracker Module Requirements
+# No external dependencies required - uses only built-in Python modules
+
+# Built-in modules used:
+# - sqlite3: Database operations
+# - uuid: Unique ID generation
+# - json: JSON serialization
+# - logging: Logging functionality
+# - datetime: Timestamp handling
+# - typing: Type hints
+# - pathlib: Path operations
+# - tempfile: Temporary file handling (for tests)
+# - unittest: Testing framework (for tests)
+
+# Python version requirement
+python_requires>=3.7 

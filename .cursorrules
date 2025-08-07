@@ -1,0 +1,83 @@
+# PHOENIX MEMORY SYSTEM - MODULE COMPLETION RULES
+
+## 🚨 CRITICAL REQUIREMENTS
+Every module MUST have ALL of these components or it's NOT complete:
+1. module.py - Standard Interface implementation
+2. [module_name].py - Core functionality 
+3. test_[module_name].py - 20+ test cases
+4. README.md - Complete documentation
+5. requirements.txt - Dependencies
+6. __init__.py - Package initialization
+7. examples/ folder with 3 working examples
+
+## 📐 STANDARD INTERFACE CONTRACT
+EVERY module.py MUST implement exactly:
+```python
+class Module:
+    def __init__(self, config_path: str = None):
+        self.name = "[MODULE_CODE]"
+        self.version = "1.0.0"
+        self.config = self.load_config(config_path)
+        
+    def health_check(self) -> dict:
+        return {
+            "status": "healthy",
+            "module": self.name,
+            "version": self.version,
+            "timestamp": datetime.now().isoformat()
+        }
+    
+    def process(self, input_data: dict) -> dict:
+        # Core processing logic
+        return {"status": "success", "data": processed_data}
+    
+    def get_schema(self) -> dict:
+        return {
+            "input": {"type": "object", "properties": {}},
+            "output": {"type": "object", "properties": {}}
+        }
+    
+    def test(self) -> dict:
+        passed = 0
+        failed = 0
+        # Run self-tests
+        return {"passed": passed, "failed": failed}
+```
+
+## 🎯 WORKING PATTERNS TO FOLLOW
+Use these COMPLETE modules as templates:
+- DF-01: Database patterns (modules/DF-01/)
+- AI-01: AI/ML patterns (modules/AI-01/)
+- UI-01: Interface patterns (modules/UI-01/)
+- IT-01: Integration patterns (modules/IT-01/)
+
+## ⚡ CODING DIRECTIVES
+- YOLO MODE: Create everything without asking
+- NO PLACEHOLDERS: Every function must work
+- TEST FIRST: Write tests before implementation
+- DOCUMENT ALWAYS: Comment complex logic
+- ERROR HANDLING: Try/except on all I/O operations
+- LOGGING: Use Python logging module
+
+## 🚫 AVOID THESE MISTAKES
+- Empty stub functions
+- Untested code
+- Missing error handling
+- Hardcoded paths
+- Missing dependencies in requirements.txt
+- Placeholder documentation
+
+## ✅ QUALITY CHECKS
+Before marking complete, verify:
+- All tests pass (20+ tests)
+- Health check returns proper status
+- All examples run without errors
+- README has usage instructions
+- No TODO or FIXME comments remain
+
+## 🚀 12-AGENT COORDINATION
+- Each agent claims 3-4 modules from JOB_QUEUE_COMPLETION.md
+- Follow reference patterns exactly
+- Update job status to CLAIMED then COMPLETE
+- Work in parallel, no conflicts
+- Complete all 38 missing modules in 30-45 minutes

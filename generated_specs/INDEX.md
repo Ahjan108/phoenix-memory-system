@@ -1,0 +1,53 @@
+# PHOENIX MEMORY SPECS - INDEX
+
+Generated: 2025-08-06 10:59:47.762183
+
+## All Specs:
+- P01: DF-01 - Core Database Schema
+- P02: DF-02 - Text Chat Importer
+- P03: DF-03 - JSON Chat Importer
+- P04: DF-04 - Markdown Importer
+- P05: DF-05 - Data Validator
+- P06: DF-06 - Backup System
+- P07: DF-07 - Export System
+- P08: DF-08 - Search Engine
+- P09: AI-01 - Conflict Detector
+- P10: AI-02 - Pattern Recognizer
+- P11: AI-03 - Evolution Tracker
+- P12: AI-04 - Synergy Matrix
+- P13: AI-05 - Success Predictor
+- P14: AI-06 - Risk Analyzer
+- P15: AI-07 - Quality Scorer
+- P16: AI-08 - Dependency Mapper
+- P17: AI-09 - Regression Guard
+- P18: AI-10 - Context Analyzer
+- P19: AI-11 - Variable Ontology
+- P20: AI-12 - Inverse Reasoner
+- P21: AI-13 - AB Test Framework
+- P22: AI-14 - Time Machine
+- P23: AI-15 - Correlation Engine
+- P24: UI-01 - Web Dashboard
+- P25: UI-02 - CLI Tool
+- P26: UI-03 - API Server
+- P27: UI-04 - Slack Bot
+- P28: UI-05 - VS Code Extension
+- P29: UI-06 - Chrome Extension
+- P30: UI-07 - Mobile App
+- P31: UI-08 - Email Digest
+- P32: UI-09 - Jupyter Integration
+- P33: UI-10 - Obsidian Plugin
+- P34: EN-01 - Prompt Tracker
+- P35: EN-02 - Mirror Mode
+- P36: EN-03 - Fork Engine
+- P37: EN-04 - Load Analyzer
+- P38: EN-05 - DNA Encoder
+- P39: EN-06 - Rehearsal System
+- P40: EN-07 - Synthesis Engine
+- P41: EN-08 - Spec Generator
+- P42: IT-01 - Integration Hub
+- P43: IT-02 - Test Generator
+- P44: IT-03 - Performance Monitor
+- P45: IT-04 - Documentation System
+- P46: IT-05 - Deployment Pipeline
+- P47: IT-06 - Error Handler
+- P48: IT-07 - QA Validator

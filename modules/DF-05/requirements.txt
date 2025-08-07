@@ -1,0 +1,14 @@
+# DF-05: Data Validator Dependencies
+# Phoenix Memory System - Data Validation and Integrity
+
+# Core Python libraries (included with Python)
+# sqlite3 - Database operations
+# json - JSON data handling  
+# datetime - Timestamp operations
+# re - Regular expression pattern matching
+# logging - Logging functionality
+# pathlib - Path operations
+# typing - Type hints
+
+# No external dependencies required - uses only Python standard library
+# This module is designed to be lightweight and self-contained

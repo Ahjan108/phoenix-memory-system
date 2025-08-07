@@ -1,0 +1,2 @@
+# IT-03 Performance Monitor Dependencies
+psutil>=5.8.0

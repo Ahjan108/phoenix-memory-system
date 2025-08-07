@@ -1,0 +1,25 @@
+# IT-04 Documentation System Dependencies
+
+# Documentation generation
+sphinx>=7.1.0
+mkdocs>=1.5.0
+markdown>=3.4.0
+
+# Code analysis
+ast-comments>=1.0.0
+python-docstring-parser>=0.15
+
+# Output formats
+weasyprint>=59.0
+reportlab>=4.0.0
+
+# Template processing
+jinja2>=3.1.0
+pyyaml>=6.0
+
+# Development tools
+black>=23.0.0
+isort>=5.12.0
+
+# Standard library modules (no install required)
+# ast, inspect, os, json, logging, datetime

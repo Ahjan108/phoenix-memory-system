@@ -1,0 +1,16 @@
+# AI-09 Regression Guard Module Requirements
+# Phoenix Memory System - Quality Regression Detection
+
+# Core dependencies
+python-dateutil>=2.8.2
+typing-extensions>=4.0.0
+
+# Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+unittest2>=1.1.0
+
+# Development dependencies
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0 

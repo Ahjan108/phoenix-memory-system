@@ -1,0 +1,391 @@
+{
+  "timestamp": "2025-08-06T13:27:36.364446",
+  "total_modules": 48,
+  "complete_modules": 0,
+  "incomplete_modules": 48,
+  "completion_percentage": 0.0,
+  "complete": [],
+  "incomplete": {
+    "AI-01": [
+      "Missing implementation file ai-01.py",
+      "Missing test file test_ai-01.py",
+      "Module import/health check failed: No module named 'sklearn'"
+    ],
+    "AI-02": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-02.py",
+      "Missing test file test_ai-02.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-03": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-03.py",
+      "Missing test file test_ai-03.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-04": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-04.py",
+      "Missing test file test_ai-04.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-05": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-05.py",
+      "Missing test file test_ai-05.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-06": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-06.py",
+      "Missing test file test_ai-06.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-07": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-07.py",
+      "Missing test file test_ai-07.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-08": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-08.py",
+      "Missing test file test_ai-08.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-09": [
+      "Missing implementation file ai-09.py",
+      "Missing test file test_ai-09.py"
+    ],
+    "AI-10": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-10.py",
+      "Missing test file test_ai-10.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-11": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-11.py",
+      "Missing test file test_ai-11.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-12": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-12.py",
+      "Missing test file test_ai-12.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-13": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-13.py",
+      "Missing test file test_ai-13.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-14": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-14.py",
+      "Missing test file test_ai-14.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "AI-15": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ai-15.py",
+      "Missing test file test_ai-15.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "DF-01": [
+      "Missing implementation file df-01.py",
+      "Missing test file test_df-01.py"
+    ],
+    "DF-02": [
+      "Missing implementation file df-02.py",
+      "Missing test file test_df-02.py"
+    ],
+    "DF-03": [
+      "Missing implementation file df-03.py",
+      "Missing test file test_df-03.py",
+      "Module import/health check failed: JSONChatImporter.__init__() got an unexpected keyword argument 'config'"
+    ],
+    "DF-04": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file df-04.py",
+      "Missing test file test_df-04.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "DF-05": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file df-05.py",
+      "Missing test file test_df-05.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "DF-06": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file df-06.py",
+      "Missing test file test_df-06.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "DF-07": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file df-07.py",
+      "Missing test file test_df-07.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "DF-08": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file df-08.py",
+      "Missing test file test_df-08.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-01": [
+      "Missing implementation file en-01.py",
+      "Missing test file test_en-01.py"
+    ],
+    "EN-02": [
+      "Missing implementation file en-02.py",
+      "Missing test file test_en-02.py",
+      "Less than 3 examples"
+    ],
+    "EN-03": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-03.py",
+      "Missing test file test_en-03.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-04": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-04.py",
+      "Missing test file test_en-04.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-05": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-05.py",
+      "Missing test file test_en-05.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-06": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-06.py",
+      "Missing test file test_en-06.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-07": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-07.py",
+      "Missing test file test_en-07.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "EN-08": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file en-08.py",
+      "Missing test file test_en-08.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "IT-01": [
+      "Missing implementation file it-01.py",
+      "Missing test file test_it-01.py"
+    ],
+    "IT-02": [
+      "Missing implementation file it-02.py",
+      "Missing test file test_it-02.py"
+    ],
+    "IT-03": [
+      "Missing implementation file it-03.py",
+      "Missing test file test_it-03.py"
+    ],
+    "IT-04": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file it-04.py",
+      "Missing test file test_it-04.py",
+      "Less than 3 examples",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "IT-05": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file it-05.py",
+      "Missing test file test_it-05.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "IT-06": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file it-06.py",
+      "Missing test file test_it-06.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "IT-07": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file it-07.py",
+      "Missing test file test_it-07.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-01": [
+      "Missing implementation file ui-01.py",
+      "Missing test file test_ui-01.py",
+      "Module import/health check failed: No module named 'flask_cors'"
+    ],
+    "UI-02": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-02.py",
+      "Missing test file test_ui-02.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-03": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-03.py",
+      "Missing test file test_ui-03.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-04": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-04.py",
+      "Missing test file test_ui-04.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-05": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-05.py",
+      "Missing test file test_ui-05.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-06": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-06.py",
+      "Missing test file test_ui-06.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-07": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-07.py",
+      "Missing test file test_ui-07.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-08": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-08.py",
+      "Missing test file test_ui-08.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-09": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-09.py",
+      "Missing test file test_ui-09.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ],
+    "UI-10": [
+      "Missing __init__.py",
+      "Missing README.md",
+      "Missing requirements.txt",
+      "Missing implementation file ui-10.py",
+      "Missing test file test_ui-10.py",
+      "Missing examples directory",
+      "Module import/health check failed: module 'module' has no attribute 'Module'"
+    ]
+  }
+}
