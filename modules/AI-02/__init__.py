@@ -1,17 +1,18 @@
 """
-AI-02: Pattern Recognizer
+AI-02 Pattern Recognizer Module
 Phoenix Memory System - AI Intelligence Layer
 
-Provides pattern recognition functionality with:
-- Text pattern detection
-- Behavioral pattern analysis
-- Temporal pattern identification
-- Anomaly detection
-- Machine learning-based classification
+Provides advanced pattern recognition with:
+- Sequential pattern mining
+- Frequency analysis
+- Pattern confidence scoring
+- ML-based pattern detection
+- Real-time pattern alerts
 """
 
-from .ai_02 import PatternRecognizer, PatternMatch, Pattern
 from .module import Module
+from .ai_02 import PatternRecognizer
 
-__all__ = ['PatternRecognizer', 'PatternMatch', 'Pattern', 'Module']
-__version__ = '1.0.0'
+__version__ = "1.0.0"
+__author__ = "Phoenix Memory System"
+__all__ = ["Module", "PatternRecognizer"]

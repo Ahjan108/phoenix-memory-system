@@ -112,8 +112,7 @@ class EvolutionTracker:
                     metric_name TEXT NOT NULL,
                     metric_value REAL NOT NULL,
                     timestamp TEXT NOT NULL,
-                    metadata TEXT,
-                    INDEX(entity_id, metric_name, timestamp)
+                    metadata TEXT
                 )
             """)
             

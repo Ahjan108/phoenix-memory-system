@@ -1,0 +1,18 @@
+#!/bin/bash
+# Background Agents Setup Requirements
+
+# Core dependencies for agent management
+PyYAML>=6.0
+requests>=2.28.0
+click>=8.0.0
+
+# For monitoring and reporting
+rich>=12.0.0
+tabulate>=0.9.0
+
+# For auto-merge functionality
+gitpython>=3.1.0
+
+# Optional: For enhanced logging and notifications
+colorlog>=6.7.0
+plyer>=2.1.0

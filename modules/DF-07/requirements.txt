@@ -1,0 +1,10 @@
+sqlite3
+pathlib
+json
+csv
+xml
+pyyaml>=6.0
+zipfile
+tempfile
+pytest>=7.0.0
+pytest-cov>=4.0.0

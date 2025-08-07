@@ -1,13 +1,2 @@
 # AI-02: Pattern Recognizer Dependencies
-# Phoenix Memory System - AI Intelligence Layer
-
-# No external dependencies required
-# This module uses only Python standard library:
-# - sqlite3 (built-in)
-# - json (built-in)
-# - logging (built-in)
-# - datetime (built-in)
-# - collections (built-in)
-# - re (built-in)
-# - math (built-in)
-# - typing (built-in)
+# Standard library modules only - no external dependencies required

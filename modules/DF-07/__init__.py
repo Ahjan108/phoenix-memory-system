@@ -1,14 +1,18 @@
 """
-DF-07: Export System Module
-Phoenix Memory System - Data Export and Format Conversion
+DF-07 Export System Module
+Phoenix Memory System - Data Foundation Layer
 
-This module provides comprehensive data export capabilities for the Phoenix Memory System.
-It supports multiple output formats, filtered exports, batch operations, and custom templates.
+Provides data export functionality with:
+- Multiple export formats (CSV, JSON, XML, YAML, etc.)
+- Filtered exports with query support
+- Batch export operations
+- Scheduled exports
+- Custom export templates
 """
 
-from .df_07 import ExportSystem
 from .module import Module
+from .df_07 import ExportSystem
 
 __version__ = "1.0.0"
 __author__ = "Phoenix Memory System"
-__all__ = ["ExportSystem", "Module"]
+__all__ = ["Module", "ExportSystem"]
