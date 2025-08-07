@@ -2,16 +2,17 @@
 
 ## Overview
 
-The Evolution Tracker module provides comprehensive tracking and analysis of how entities change over time within the Phoenix Memory System. It monitors trends, detects anomalies, predicts future behavior, and compares evolutionary patterns across different entities.
+The Evolution Tracker module provides sophisticated change detection and evolution monitoring capabilities for the Phoenix Memory System. It tracks how entities evolve over time, detects trends, and predicts future states based on historical patterns.
 
 ## Features
 
-- **Change Recording**: Track value changes for any entity over time
-- **Trend Analysis**: Analyze growth patterns and directional changes
-- **Anomaly Detection**: Identify unusual deviations from normal patterns
-- **Trend Prediction**: Forecast future values based on historical data
-- **Entity Comparison**: Compare evolution patterns across multiple entities
-- **Performance Tracking**: Monitor system and module performance evolution
+- **Change Detection**: Track and analyze changes in any type of data
+- **Trend Analysis**: Automatically detect trends in entity evolution
+- **Future Prediction**: Predict future states based on historical patterns
+- **Multi-Entity Monitoring**: Track evolution across multiple entities simultaneously
+- **Complex Data Support**: Handle numeric, string, boolean, and complex object changes
+- **Statistical Analysis**: Comprehensive statistics and pattern recognition
+- **Risk Assessment**: Identify potential risk factors in evolution patterns
 
 ## Installation
 
@@ -28,251 +29,225 @@ from module import Module
 # Initialize the evolution tracker
 tracker = Module()
 
-# Record changes
+# Track a change
 result = tracker.process({
-    "operation": "record_change",
+    "operation": "track_change",
     "params": {
-        "entity_id": "user_activity_score",
-        "value": 85.5,
-        "metadata": {"date": "2024-01-15", "type": "daily_score"}
+        "entity_id": "user_123",
+        "entity_type": "user",
+        "change_type": "activity_level",
+        "old_value": 5,
+        "new_value": 8
     }
 })
 
-# Analyze trends
-trends = tracker.process({
-    "operation": "analyze_trends",
+# Get evolution history
+history = tracker.process({
+    "operation": "get_evolution_history",
     "params": {
-        "entity_id": "user_activity_score",
-        "days": 30
+        "entity_id": "user_123",
+        "days": 7
     }
 })
-
-print(f"Growth rate: {trends['result']['trends']['growth_rate']:.2%}")
 ```
 
 ## API Reference
 
 ### Operations
 
-#### `record_change`
-Record a new data point for an entity.
+#### `track_change`
+Track a change event for an entity.
 
 **Parameters:**
 - `entity_id` (str): Unique identifier for the entity
-- `value` (number): Numeric value to record
-- `metadata` (dict, optional): Additional context information
+- `entity_type` (str): Type of entity (user, system, feature, etc.)
+- `change_type` (str): Type of change being tracked
+- `old_value` (any): Previous value
+- `new_value` (any): New value
+- `metadata` (dict, optional): Additional metadata
 
 **Returns:**
 ```json
 {
     "status": "success",
     "result": {
-        "change_id": 123,
-        "entity_id": "user_activity_score",
-        "value": 85.5
+        "event_tracked": true,
+        "magnitude": 0.6,
+        "timestamp": "2024-01-15T10:30:00"
     }
 }
 ```
 
-#### `analyze_trends`
-Analyze trends for an entity over a specified time period.
+#### `get_evolution_history`
+Retrieve evolution history for an entity.
 
 **Parameters:**
-- `entity_id` (str): Entity to analyze
-- `days` (int): Number of days to include in analysis
+- `entity_id` (str): Entity to get history for
+- `days` (int): Number of days to look back (default: 7)
 
 **Returns:**
 ```json
 {
     "status": "success",
     "result": {
-        "trends": {
-            "total_changes": 15,
-            "growth_rate": 0.125,
-            "trend_direction": "increasing",
-            "average_value": 78.3,
-            "volatility": 0.15
-        }
+        "entity_id": "user_123",
+        "history": [...],
+        "total_events": 15,
+        "days_covered": 7
     }
 }
 ```
 
-#### `detect_anomalies`
-Identify unusual values that deviate from normal patterns.
+#### `get_trends`
+Get detected trends for entities.
 
 **Parameters:**
-- `entity_id` (str): Entity to check for anomalies
-- `threshold` (float): Number of standard deviations for anomaly detection
+- `entity_id` (str, optional): Filter by specific entity
+- `trend_type` (str, optional): Filter by trend type
 
 **Returns:**
 ```json
 {
     "status": "success",
     "result": {
-        "anomalies": [
-            {
-                "change_id": 89,
-                "value": 150.0,
-                "deviation": 2.5,
-                "timestamp": "2024-01-15T10:30:00"
-            }
-        ]
+        "trends": [...],
+        "total_trends": 8
     }
 }
 ```
 
-#### `predict_trend`
-Forecast future values based on historical trends.
+#### `predict_future_state`
+Predict future state based on evolution patterns.
 
 **Parameters:**
-- `entity_id` (str): Entity to predict
-- `periods_ahead` (int): Number of future periods to predict
+- `entity_id` (str): Entity to predict for
+- `horizon_hours` (int): Prediction horizon in hours (default: 24)
 
 **Returns:**
 ```json
 {
     "status": "success",
     "result": {
-        "predictions": [
-            {
-                "period": 1,
-                "predicted_value": 92.3,
-                "confidence": 0.85
-            }
-        ]
-    }
-}
-```
-
-#### `get_evolution_summary`
-Get comprehensive evolution summary for an entity.
-
-**Parameters:**
-- `entity_id` (str): Entity to summarize
-
-**Returns:**
-```json
-{
-    "status": "success",
-    "result": {
-        "entity_id": "user_activity_score",
-        "total_changes": 20,
-        "first_value": 60.0,
-        "latest_value": 85.5,
-        "total_change": 25.5,
-        "change_percentage": 42.5,
-        "volatility": 0.12
-    }
-}
-```
-
-#### `compare_entities`
-Compare evolution patterns across multiple entities.
-
-**Parameters:**
-- `entity_ids` (list): List of entity IDs to compare
-- `metric` (str): Comparison metric ("growth_rate", "average_value", etc.)
-
-**Returns:**
-```json
-{
-    "status": "success",
-    "result": {
-        "entities": [
-            {
-                "entity_id": "user_123",
-                "value": 0.15
-            }
-        ],
-        "metric": "growth_rate"
+        "prediction_time": "2024-01-16T10:30:00",
+        "primary_trend": {...},
+        "predicted_change": {...},
+        "risk_factors": [...],
+        "reliability": 0.85
     }
 }
 ```
 
 #### `get_statistics`
-Get system-wide evolution tracking statistics.
+Get comprehensive evolution tracking statistics.
 
 **Returns:**
 ```json
 {
     "status": "success",
     "result": {
-        "total_entities": 45,
-        "total_changes": 1250,
-        "average_changes_per_entity": 27.8,
-        "most_active_entity": "system_performance",
-        "tracking_period_days": 30
+        "total_events": 1250,
+        "total_trends": 45,
+        "high_confidence_trends": 32,
+        "recent_activity": 18,
+        "confidence_rate": 0.71,
+        "activity_rate": 0.75
     }
 }
 ```
 
-## Use Cases
+## Change Magnitude Calculation
+
+The system automatically calculates change magnitude based on data type:
+
+### Numeric Values
+```python
+magnitude = abs((new_value - old_value) / old_value)
+```
+
+### String Values
+```python
+# Uses Levenshtein-like distance
+changes = character_differences + length_difference
+magnitude = changes / max_length
+```
+
+### Boolean Values
+```python
+magnitude = 1.0 if old_value != new_value else 0.0
+```
+
+### Complex Objects
+```python
+# Converts to JSON and compares as strings
+magnitude = string_magnitude(json_old, json_new)
+```
+
+## Trend Detection
+
+### Trend Types
+- **linear**: Consistent increase or decrease
+- **steady**: Stable with minimal variation
+- **volatile**: High variance in changes
+- **irregular**: No clear pattern
+
+### Trend Directions
+- **increasing**: Upward trend
+- **decreasing**: Downward trend  
+- **stable**: No significant change
+- **volatile**: Highly variable
+
+### Confidence Calculation
+```python
+confidence = (data_points_factor + variance_factor) / 2
+```
+
+## Examples
+
+### Basic Change Tracking
+```python
+# Track user activity increase
+tracker.process({
+    "operation": "track_change",
+    "params": {
+        "entity_id": "user_alice",
+        "entity_type": "user",
+        "change_type": "login_frequency",
+        "old_value": 3,
+        "new_value": 7
+    }
+})
+```
 
 ### System Performance Monitoring
 ```python
-# Track server response times
+# Track system response time improvement
 tracker.process({
-    "operation": "record_change",
+    "operation": "track_change",
     "params": {
-        "entity_id": "web_server_response_time",
-        "value": 120.5,
-        "metadata": {"server": "prod-01", "endpoint": "/api/users"}
-    }
-})
-
-# Detect performance anomalies
-anomalies = tracker.process({
-    "operation": "detect_anomalies",
-    "params": {
-        "entity_id": "web_server_response_time",
-        "threshold": 2.0
+        "entity_id": "api_server",
+        "entity_type": "system",
+        "change_type": "response_time",
+        "old_value": 250.5,
+        "new_value": 180.2,
+        "metadata": {"measurement_method": "avg_over_1hour"}
     }
 })
 ```
 
-### User Behavior Analysis
+### Configuration Evolution
 ```python
-# Track user engagement scores
+# Track configuration changes
+old_config = {"timeout": 30, "retries": 3}
+new_config = {"timeout": 45, "retries": 5, "cache": True}
+
 tracker.process({
-    "operation": "record_change",
+    "operation": "track_change",
     "params": {
-        "entity_id": "user_456_engagement",
-        "value": 78.5,
-        "metadata": {"session_duration": 1800, "actions": 15}
-    }
-})
-
-# Analyze engagement trends
-trends = tracker.process({
-    "operation": "analyze_trends",
-    "params": {
-        "entity_id": "user_456_engagement",
-        "days": 14
-    }
-})
-```
-
-### Business Metrics Evolution
-```python
-# Track key business indicators
-metrics = ["conversion_rate", "customer_satisfaction", "revenue_per_user"]
-
-for metric in metrics:
-    tracker.process({
-        "operation": "record_change",
-        "params": {
-            "entity_id": f"business_{metric}",
-            "value": get_current_value(metric),
-            "metadata": {"department": "analytics"}
-        }
-    })
-
-# Compare business metrics
-comparison = tracker.process({
-    "operation": "compare_entities",
-    "params": {
-        "entity_ids": [f"business_{m}" for m in metrics],
-        "metric": "growth_rate"
+        "entity_id": "app_config",
+        "entity_type": "configuration",
+        "change_type": "settings_update",
+        "old_value": old_config,
+        "new_value": new_config
     }
 })
 ```
@@ -282,117 +257,91 @@ comparison = tracker.process({
 ```json
 {
     "db_path": "evolution_tracker.db",
-    "max_changes": 10000,
-    "analysis_window_days": 30,
-    "trend_threshold": 0.1,
-    "debug": false
+    "evolution_window_hours": 24,
+    "min_data_points": 3,
+    "trend_confidence_threshold": 0.5,
+    "debug": false,
+    "timeout": 30
 }
 ```
 
 ## Performance
 
-- **Efficient Storage**: Optimized database schema for time-series data
-- **Fast Queries**: Indexed lookups for trend analysis
-- **Memory Management**: Handles large datasets efficiently
-- **Scalability**: Supports thousands of entities and millions of data points
+- **Database**: SQLite with optimized indexes
+- **Memory Usage**: Minimal with efficient caching
+- **Processing Speed**: Real-time change tracking
+- **Scalability**: Handles thousands of entities and events
+- **Storage**: Compressed event storage with metadata
 
 ## Testing
+
+Run the test suite:
 
 ```bash
 python test_ai_03.py
 ```
 
 The test suite includes:
-- Change recording tests
-- Trend analysis validation
-- Anomaly detection accuracy
-- Prediction algorithm tests
+- Change magnitude calculation tests
+- Trend detection algorithm tests
+- Prediction accuracy tests
 - Database performance tests
+- Multi-entity tracking tests
+
+## Use Cases
+
+### Business Intelligence
+- Revenue trend analysis
+- Customer behavior evolution
+- Market performance tracking
+- KPI monitoring and prediction
+
+### System Monitoring
+- Performance degradation detection
+- Resource usage evolution
+- Error rate trend analysis
+- Capacity planning
+
+### User Experience
+- User engagement evolution
+- Feature adoption tracking
+- Satisfaction trend analysis
+- Behavioral pattern changes
+
+### DevOps
+- Deployment impact tracking
+- Code quality evolution
+- Bug frequency trends
+- Team productivity analysis
 
 ## Integration
 
 The Evolution Tracker integrates with:
 
-- **System Monitoring**: Track server and application metrics
-- **User Analytics**: Monitor user behavior patterns
-- **Business Intelligence**: Track KPIs and business metrics
-- **Phoenix Modules**: Monitor module performance and health
-- **Quality Assurance**: Track code quality and bug metrics
-
-## Examples
-
-### Tracking Code Quality Evolution
-```python
-# Record daily code quality metrics
-quality_metrics = {
-    "test_coverage": 85.2,
-    "code_complexity": 3.4,
-    "bug_density": 0.12,
-    "documentation_ratio": 78.5
-}
-
-for metric, value in quality_metrics.items():
-    tracker.process({
-        "operation": "record_change",
-        "params": {
-            "entity_id": f"code_quality_{metric}",
-            "value": value,
-            "metadata": {"project": "phoenix_memory", "team": "core"}
-        }
-    })
-```
-
-### Performance Regression Detection
-```python
-# Detect performance regressions
-for endpoint in ["api/search", "api/users", "api/analytics"]:
-    anomalies = tracker.process({
-        "operation": "detect_anomalies",
-        "params": {
-            "entity_id": f"endpoint_{endpoint.replace('/', '_')}_response_time",
-            "threshold": 1.5
-        }
-    })
-    
-    if anomalies["result"]["anomalies"]:
-        print(f"Performance regression detected in {endpoint}")
-```
-
-### Predictive Capacity Planning
-```python
-# Predict future resource needs
-resources = ["cpu_usage", "memory_usage", "disk_usage", "network_bandwidth"]
-
-for resource in resources:
-    predictions = tracker.process({
-        "operation": "predict_trend",
-        "params": {
-            "entity_id": f"system_{resource}",
-            "periods_ahead": 30
-        }
-    })
-    
-    # Alert if any resource is predicted to exceed 80%
-    for pred in predictions["result"]["predictions"]:
-        if pred["predicted_value"] > 80:
-            print(f"Resource {resource} predicted to exceed 80% in {pred['period']} periods")
-```
+- **Monitoring Systems**: Real-time change detection
+- **Analytics Platforms**: Trend data export
+- **Alert Systems**: Anomaly-based notifications
+- **Reporting Tools**: Evolution reports and dashboards
+- **ML Pipelines**: Feature engineering for predictions
 
 ## Troubleshooting
 
 ### Common Issues
 
-1. **Insufficient Data Points**
-   - Ensure at least 5-10 data points for meaningful trend analysis
-   - Use shorter analysis windows for new entities
+1. **Low Trend Detection**
+   - Increase data points collection
+   - Reduce minimum data points threshold
+   - Check change magnitude sensitivity
 
-2. **Anomaly Detection Sensitivity**
-   - Adjust threshold parameter (lower = more sensitive)
-   - Consider entity-specific thresholds
+2. **Inaccurate Predictions**
+   - Ensure sufficient historical data
+   - Verify trend confidence levels
+   - Consider external factors
 
-3. **Prediction Accuracy**
-   - More historical data improves prediction accuracy
-   - Seasonal patterns may require specialized handling
+3. **Performance Issues**
+   - Optimize database indexes
+   - Implement data retention policies
+   - Use batch processing for bulk changes
 
 ## License
 
@@ -400,4 +349,4 @@ This module is part of the Phoenix Memory System and follows the same license te
 
 ## Version History
 
-- **1.0.0**: Initial release with trend analysis, anomaly detection, and prediction capabilities
+- **1.0.0**: Initial release with change tracking, trend detection, and future prediction
